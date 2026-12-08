@@ -1,0 +1,60 @@
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="css/style.css">
+<meta charset="utf-8">
+<title>註冊網頁</title>
+</head>
+
+<body>
+	<div class="signup-box">
+	<center>
+		<div class="header">
+		<img src="img/logo.gif" align="left" alt="logo" width="50" height="50" /><h1>異常現象智動辨識通報系統</h1>
+		</div>
+		<br>		
+		<form action="index.php" method="post">
+			<div class="input-group">
+			<img src="img/comuser.png" align="center" alt="users" /><label>姓名</label>
+			<input type="text" name="wname" value="" placeholder="" required>
+			</div>
+			<div class="input-group">
+			<img src="img/portrait.png" align="center" alt="account" /><label>帳號</label>
+			<input type="text" name="account" value="" placeholder="" required>
+			</div>
+			<div class="input-group">
+			<img src="img/key.png" align="center" alt="password" /><label>密碼</label>
+			<input type="password" name="password" value="" placeholder="" required>
+			</div>
+			<div class="input-group">
+			<img src="img/check.png" align="center" alt="password_check" /><label>確認密碼</label>
+			<input type="password" name="password_2">
+			</div>
+			<div class="input-group">
+			<img src="img/call-history.png" align="center" alt="phone" /><label>手機號碼</label>
+			<input type="text" name="phone" value="" placeholder="" required>
+			</div>
+			<div class="input-group">
+			<img src="img/mail.png" align="center" alt="mail" /><label>信箱</label>
+			<input type="text" name="email" value="" placeholder="" required>
+			</div>
+			<div class="input-group">
+			<img src="img/unit.png" align="center" alt="unit" /><label>使用單位</label>
+			<input type="text" name="unit" value="" placeholder="" required>
+			</div>
+			<div class="input-group">
+			<img src="img/id.png" align="center" alt="id" /><label>LineID</label>
+			<input type="text" name="lineid" value="" placeholder="" required>
+			</div>
+			<input type="button" value="回首頁" onclick="location.href='main.html'" style="width:120px;height:45px;border-radius:10px;background-color:#556B2F;color:white;font-size:15px;">
+			<input type="submit" name="save" value="註冊">
+			
+
+			<div class="bottom">
+				<p><h4>異常現象智動辨識通報系統的使命是「防範悲劇發生之社會安全維護」，自2021年研發該系統希望可以運用現有的資訊，啟動事先防範機制，降低悲劇的發生率。</h4></p>
+				<h4>歡迎聯絡我們：GTopic2021Abnormal@gmail.com</h4>
+			</div>			
+		</form>
+	</div>
+		
+</body>
+</html>

@@ -1,0 +1,616 @@
+@charset "utf-8";
+/* Global Styles */
+
+body {
+    margin-left: auto;
+    margin-right: auto;
+    width: 92%;
+    max-width: 960px;
+    padding-left: 2.275%;
+    padding-right: 2.275%;
+    color: rgb(240,235,226);
+}
+html{
+	scroll-behavior: smooth;
+}
+/* Header */
+header {
+	text-align: center;
+	display: block;
+}
+/*header .profileLogo .logoPlaceholder {
+	background-color: #444360;
+	width: 100%;
+	text-align: center;
+}*/
+header .externalResources {
+	background-color:rgb(209,192,165);
+	display: inline-block;
+	text-align: center;
+	margin-top: 0;
+	margin-bottom: -2px;
+	padding-top: 3%;
+	padding-bottom: 2%;
+	cursor: pointer;
+	width: 20%;
+	height: 3%;
+	border-radius:40px; 
+
+}
+header .externalResources:hover {
+	background-color: rgba(153,153,153,1.00);
+}
+.externalResources a {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color: rgb(126,107,90);
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 10px;
+	
+    text-decoration: none;
+    text-align: center;
+}
+hr {
+	background-color: rgba(208,207,207,1.00);
+	height: 1px;
+}
+
+/* Main Content sections */
+.mainContent .section1 {
+	display: block;
+}
+.section1 .sectionTitle, .section2 .sectionTitle, .section3 .sectionTitle, .section4 .sectionTitle , .section5 .sectionTitle{
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color: rgb(166,147,124);
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.section1 .sectionTitleRule, .section2 .sectionTitleRule, .section3 .sectionTitleRule, .section4 .sectionTitleRule , .section5 .sectionTitleRule{
+	margin: 0 3% 0 0;
+	float: left;
+	clear: both;
+}
+.section1 .sectionTitleRule2, .section2 .sectionTitleRule2, .section3 .sectionTitleRule2, .section4 .sectionTitleRule2 , .section5 .sectionTitleRule2{
+	background-color: rgba(208,207,207,1.00);
+	height: 1px;
+	padding: 0px;
+}
+.mainContent .section1 .section1Content {
+	font-family: ProximaNova;
+	font-size: 20px;
+	font-weight: 400;
+	color: rgba(97,97,97,1);
+}
+.mainContent .section1 .section1Content span {
+	color: rgba(146,146,146,1.00);
+	font-family: sans-serif;
+}
+.section2 .sectionContentTitle {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color: rgb(126,107,90);
+    font-size: 20px;
+    font-weight: 700;
+}
+.section2 .sectionContentSubTitle {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color: rgba(68,67,67,1.00);
+    font-size: 14px;
+    font-weight: 400;
+}
+.section2 .sectionContent {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color:rgb(27,27,27);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: rgba(117,117,117,1);
+}
+.section3 .sectionContentTitle {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color: #2C2222;
+    font-size: 28px;
+    font-weight: 700; 
+}
+.section3 .sectionContent {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color: rgb(27,27,27);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+.section4 .sectionContentTitle {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color: #61645C;
+    font-size: 20px;
+    font-weight: 700;
+}
+.section4 .sectionContent {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color:rgb(27,27,27);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+.section5 .sectionContentTitle {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color: rgba(146,146,146,1.00);
+    font-size: 20px;
+    font-weight: 700; 
+}
+.section5 .sectionContent {
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    color: rgba(117,117,117,1);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+.mainContent {
+	display: block;
+}
+
+.stretch {
+	content: '';
+	display: inline-block;
+	margin-left: 2%;
+	margin-right: 2%;
+}
+/* Footer */
+footer .footerDisclaimer {
+	font-family: sans-serif;
+	font-size: 14px;
+	line-height: 18px;
+	color: rgba(104,103,103,1.00);
+	font-weight: 700;
+}
+footer .footerDisclaimer span {
+	color: rgba(181,178,178,1.00);
+	font-weight: 400;
+}
+footer .footerNote {
+	font-family: sans-serif;
+	font-size: 14px;
+	line-height: 18px;
+	color: rgba(104,103,103,1.00);
+	font-weight: 700;
+}
+footer .footerNote span {
+	color: rgba(181,178,178,1.00);
+	font-weight: 400;
+}
+
+/* Media query for Mobile devices*/
+@media only screen and (min-width : 285px) and (max-width : 480px) {
+/* Header */
+header {
+	width: 92%;
+	float: none;
+}
+header .profileLogo .logoPlaceholder {
+	display: inline-block;
+}
+.socialNetworkNavBar {
+	text-align: center;
+	display: block;
+	margin-top: 60px;
+	clear: both;
+	margin-bottom: 15%;
+}
+.socialNetworkNavBar .socialNetworkNav {
+	width: 60px;
+	height: 60px;
+	display: inline-block;
+	margin-right: 23px;
+}
+/* Main content sections */
+.mainContent .section1 {
+	text-align: center;
+	margin-bottom: 10%;
+}
+.section1 .section1Title, .section2 .section1Title, .section3 .section1Title, .section4 .section1Title , .section5 .section1Title {
+	text-align: center;
+}
+.section1 .sectionTitleRule, .section2 .sectionTitleRule, .section3 .sectionTitleRule, .section4 .sectionTitleRule , .section5 .sectionTitleRule {
+	width: 100%;
+}
+.section1 .sectionTitleRule2, .section2 .sectionTitleRule2, .section3 .sectionTitleRule2, .section4 .sectionTitleRule2 , .section5 .sectionTitleRule2{
+	display: none;
+}
+.mainContent .section1 .section1Content {
+	display: inline-block;
+	text-align: left;
+	font-family: sans-serif;
+	text-align: justify;
+}
+.mainContent .section2 {
+	display: block;
+	text-align: center;
+}
+.section2 .section2Content {
+	margin-top: 10%;
+	text-align: justify;
+	margin-bottom: 10%;
+}
+.mainContent .section3 {
+	display: block;
+	text-align: center;
+}
+.section3 .section3Content {
+	margin-top: 10%;
+	text-align: justify;
+	margin-bottom: 10%;
+}
+.mainContent .section4 {
+	display: block;
+	text-align: center;
+}
+.section4 .section3Content {
+	margin-top: 10%;
+	text-align: justify;
+	margin-bottom: 10%;
+}
+.mainContent .section5 {
+	display: block;
+	text-align: center;
+}
+.section5 .section3Content {
+	margin-top: 10%;
+	text-align: justify;
+	margin-bottom: 10%;
+}
+.mainContent .externalResourcesNav {
+	margin-bottom: 10%;
+}
+.mainContent .externalResourcesNav .externalResources {
+	width: 100%;
+	height: 35px;
+}
+/* Footer */
+footer {
+	
+	display: block;
+	text-align: center;
+	font-family: sans-serif;
+}
+}
+
+/* Media Query for Tablets */
+@media only screen and (min-width : 481px) and (max-width : 1024px) {
+/* Header */
+header {
+	width: 92%;
+	float: none;
+}
+header .profileLogo .logoPlaceholder {
+	display: inline-block;
+	font-family: 'Montserrat', sans-serif;
+}
+
+/* Main content and sections */
+.section1 .section1Title, .section2 .section1Title, .section3 .section1Title, .section4 .section1Title , .section5 .section1Title{
+	text-align: center;
+}
+.section1 .sectionTitleRule, .section2 .sectionTitleRule, .section3 .sectionTitleRule, .section4 .sectionTitleRule , .section5 .sectionTitleRule{
+	width: 100%;
+}
+.section1 .sectionTitleRule2, .section2 .sectionTitleRule2, .section3 .sectionTitleRule2, .section4 .sectionTitleRule2 , .section5 .sectionTitleRule2{
+	display: none;
+}
+.mainContent .section1 .section1Content {
+    display: block;
+    margin: 0% 0% 0% 20%;
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+    margin-top: 5%;
+    margin-bottom: 5%;
+    font-size: 16px;
+    color: rgba(50,49,49,1);
+}
+.mainContent .section2 {
+	clear: both;
+}
+.section2 .section2Content {
+	padding: 0px;
+	margin-left: 20%;
+	font-family: sans-serif;
+	margin-top: 5%;
+	margin-bottom: 30%;
+}
+
+.mainContent .section3 {
+	margin-top: 30%;
+	clear: both;
+}
+.section3 .section3Content {
+	padding: 0px;
+	margin-left: 20%;
+	font-family: sans-serif;
+	margin-top: 5%;
+	margin-bottom: 5%;
+}
+
+.mainContent .section4 {
+	margin-top: 30%;
+	clear: both;
+}
+.section4 .section4Content {
+	padding: 0px;
+	margin-left: 20%;
+	font-family: sans-serif;
+	margin-top: 5%;
+	margin-bottom: 5%;
+}
+.mainContent .section5 {
+	margin-top: 30%;
+	clear: both;
+}
+.section5 .section4Content {
+	padding: 0px;
+	margin-left: 20%;
+	font-family: sans-serif;
+	margin-top: 5%;
+	margin-bottom: 5%;
+}
+
+/* Footer */
+footer .footerDisclaimer {
+	float: left;
+	margin-left: 3%;
+	font-family: sans-serif;
+}
+footer .footerNote {
+	float: right;
+	margin-right: 3%;
+	font-family: sans-serif;
+}
+}
+
+/* Desktops and laptops  */
+@media only screen and (min-width:1025px) {
+/* Header */
+
+/* Main content sections */
+.section1 .sectionTitleRule, .section2 .sectionTitleRule, .section3 .sectionTitleRule, .section4 .sectionTitleRule , .section5 .sectionTitleRule{
+	width: 22.5%;
+}
+.mainContent .section1 .section1Content {
+    display: block;
+    margin-top: 0%;
+    margin-right: 0%;
+    margin-left: 26%;
+    margin-bottom: 0%;
+    font-family: "微軟正黑體", "標楷體", "新細明體";
+}
+.mainContent .section2 {
+	clear: both;
+}
+.section2 .section2Content {
+	padding: 0px;
+	margin-left: 26%;
+	font-family: sans-serif;
+}
+.mainContent .section3 {
+	clear: both;
+}
+.section3 .section3Content {
+	padding: 0px;
+	margin-left: 26%;
+	font-family: sans-serif;
+}
+.mainContent .section4 {
+	clear: both;
+}
+.section4 .section4Content {
+	padding: 0px;
+	margin-left: 26%;
+	font-family: sans-serif;
+}
+.mainContent .section5 {
+	clear: both;
+}
+.section5 .section5Content {
+	padding: 0px;
+	margin-left: 26%;
+	font-family: sans-serif;
+}
+
+/* Footer */
+footer .footerDisclaimer {
+	float: left;
+	margin-left: 3%;
+	font-family: sans-serif;
+}
+footer .footerNote {
+	float: right;
+	margin-right: 3%;
+	font-family: sans-serif;
+}
+}
+.slider_container {
+  width: 720px;
+  height: 450px;
+  overflow: hidden;
+  position: relative;
+  border: 12px solid;
+  border-top-color: rgb(27,27,27);
+  border-left-color: rgb(27,27,27);
+  border-bottom-color: rgb(27,27,27);
+  border-right-color: rgb(27,27,27);
+  background-color: #f5f5f5;
+}
+/*.section2Content.slider_container:before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0;
+  left: -100%;
+  opacity: 1;
+  filter: alpha(opacity=100);
+  width: 100%;
+  height: 100%;
+  animation: bk 25s linear;
+}*/
+.slider_container div {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 1;
+  filter: alpha(opacity=100);
+  left: 100%;
+  width: 100%;
+  -webkit-animation: round 25s linear infinite;
+  animation: round 25s linear infinite;
+}
+.slider_container div img {
+  width: 100%;
+	height: auto;
+}
+@-webkit-keyframes round {
+  4% {
+    opacity: 1;
+    filter: alpha(opacity=100);
+    left: 0;
+    /* 0 - 1秒 滑入*/
+  }
+  20% {
+    opacity: 1;
+    filter: alpha(opacity=100);
+    left: 0;
+    /* 1- 5秒靜止*/
+  }
+  24% {
+    opacity: 1;
+    filter: alpha(opacity=100);
+    left: -100%;
+    /* 5-6秒滑出*/
+  }
+  26% {
+    opacity: 0;
+    filter: alpha(opacity=0);
+    left: -100%;
+    /* 6-6.5秒變透明*/
+  } 
+  28% {
+    opacity: 0;
+    filter: alpha(opacity=0);
+    left: 100%;
+    /* 6.5-7秒回到起始位置*/
+  } 
+}
+@keyframes bk {
+  0% {
+    left: 0;
+    /* 初始位置*/
+  }
+  4% {
+    left: -100%;
+    /* 0 - 1秒 滑出*/
+  }   
+}
+
+@keyframes bk {
+  0% {
+    left: 0;
+    /* 初始位置*/
+  }
+  4% {
+    left: -100%;
+    /* 0 - 1秒 滑出*/
+  }  
+}
+.slider_container div:nth-child(5) {
+  -webkit-animation-delay: 0s;
+  animation-delay: 0s;
+}
+.slider_container div:nth-child(4) {
+  -webkit-animation-delay: 5s;
+  animation-delay: 5s;
+}
+.slider_container div:nth-child(3) {
+  -webkit-animation-delay: 10s;
+  animation-delay: 10s;
+}
+.slider_container div:nth-child(2) {
+  -webkit-animation-delay: 15s;
+  animation-delay: 15s;
+}
+.slider_container div:nth-child(1) {
+  -webkit-animation-delay: 20s;
+  animation-delay: 20s;
+}
+.section2Content.rwd_slider_container_wrapper {
+
+  width: 720px;
+  height: 450px;
+}
+.rwd_slider_container {
+  position: relative;
+  display: block;
+  height: 0;
+  padding: 0;
+  overflow: hidden;
+  padding-bottom: 64%;
+  box-sizing: border-box;
+}
+.rwd_slider_container .slider_container {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+
+.to-top {
+  background: white;
+  position: fixed;
+  bottom: 16px;
+  right:32px;
+  width:50px;
+  height:50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size:32px;
+  color:#1f1f1f;
+  text-decoration: none;
+  opacity:0;
+  pointer-events: none;
+  transition: all .4s;
+}
+
+.to-top.active {
+  bottom:32px;
+  pointer-events: auto;
+  opacity:1;
+}
+
+
+input{
+	font-family: "微軟正黑體", "標楷體", "新細明體";
+	border:0;
+	background-color:rgb(209,192,165);
+	color:rgb(126,107,90);
+	margin-top: 5%;
+	cursor:pointer;
+	width:150px;
+	height:60px;
+	font-size: 20px;
+	font-weight: 500;
+	border-radius:8px;
+  }
+
+input:hover{
+	font-family: "微軟正黑體", "標楷體", "新細明體";
+	color:rgb(126,107,90);
+	background-color:rgba(153,153,153,1.00);
+	border:none;
+}
+
+

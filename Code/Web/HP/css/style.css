@@ -1,0 +1,90 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body{
+	font-size: 100%;
+	background-color: white;
+	font-family:"微軟正黑體", "標楷體", "新細明體";
+}
+
+.header {
+  width: 92%;
+  margin: 50px auto 0px;
+  color: rgb(126,107,90);
+  background: rgb(209,192,165);
+  text-align: center;
+  border: 1px solid rgb(209,192,165);
+  border-bottom: none;
+  border-radius: 10px 10px 0px 0px;
+  padding: 20px;
+}
+.bottom{
+	width: 92%;
+	margin: 10px auto 0px;
+	color: rgb(126,107,90);
+	background: rgb(209,192,165);
+	text-align: center;
+	border: 1px solid rgb(209,192,165);
+	border-bottom: none;
+	border-radius: 0px 0px 10px 10px;
+	padding: 20px;
+}
+
+.signup-box{
+	width: 500px;
+	height: 980px;
+	margin: 10px auto 0px;
+	background-color: rgb(240,235,226);
+	border-radius: 10px 10px 10px 10px;
+}
+
+h1{
+	text-align: center;
+	padding-top: 10px;
+}
+h4{
+	text-align: center;
+	padding-top: 40px;
+}
+.input-group {
+  margin: 10px 0px 10px 0px;
+}
+.input-group label {
+  display: block;
+  text-align: center;
+  margin: 0px 10px 10px 10px;
+  font-size: 13pt;
+  font-family: Microsoft JhengHei;;
+}
+.input-group input {
+  height: 30px;
+  width: 70%;
+  margin: auto;
+  padding: 5px 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+/*註冊按鈕*/
+input[type=submit]{
+	font-family: "微軟正黑體", "標楷體", "新細明體";
+	font-size: 1em;
+	width:120px;
+	height:45px;
+	border:0;
+	background-color:#556B2F;
+	color:#fff;
+	border-radius:10px;
+	cursor:pointer;}
+
+input[type=submit]:hover{
+	color:#003C9D;
+	background-color:rgba(153,153,153,1.00);
+	border:none;
+	font-family: "微軟正黑體", "標楷體", "新細明體";
+	border:none;
+}
+
+
