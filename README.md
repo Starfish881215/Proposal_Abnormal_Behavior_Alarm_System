@@ -2,8 +2,7 @@
 
 <img src="Image/logo.gif" width="160" alt="logo">
 
-# 異常現象智動辨識通報系統
-### Proposal: Abnormal Behavior Alarm System
+# Abnormal Behavior Alarm System
 
 This project moves beyond patrols and post-incident reviews by analyzing live video streams. It segments frames, recognizes people, detects anomalies, and sends alerts. The goal is to spot abnormal crowd behavior early, enabling timely action to prevent risks and improve public safety.
 
@@ -16,79 +15,90 @@ This project moves beyond patrols and post-incident reviews by analyzing live vi
 
 ---
 
-## 專案簡介
+## Overview
 
-傳統的監控多半仰賴人力巡邏或事後調閱影片。本系統直接分析即時影像串流，自動切割影格、辨識人物與物品、判斷是否有打架等異常行為，一旦偵測到就立即透過 LINE 與 Email 通報相關單位，並把異常片段存檔，方便事後查詢與回放。
+Traditional surveillance relies on guards on patrol or on reviewing footage after something has already happened. This system analyzes live video streams directly: it splits the stream into frames, detects people and objects, and decides whether abnormal behavior such as a fight is taking place. When it finds one, it immediately alerts the responsible staff through LINE and email, and saves the clip so it can be searched and replayed later.
 
-## 功能特色
+## Features
 
-- **多種影像來源**：支援 Web CAM、YouTube Live 直播與本機影片
-- **人物與武器偵測追蹤**：YOLOv5 偵測目標，DeepSORT 持續追蹤同一個人
-- **異常行為辨識**：以 Keras 影片分類模型判斷是否發生打鬥等暴力行為
-- **即時通報**：偵測到異常時推播 LINE Notify 訊息與截圖，並寄送 Email
-- **影像紀錄回放**：依年份、月份、日期、事件種類、位置、攝影機查詢並播放異常片段
-- **會員網站**：系統介紹、註冊與登入頁面
+- **Multiple video sources**: webcam, YouTube Live streams, and local video files
+- **Person and weapon detection with tracking**: YOLOv5 detects targets and DeepSORT keeps track of each person across frames
+- **Abnormal behavior recognition**: a Keras video classification model detects violent behavior such as fighting
+- **Real-time alerts**: LINE Notify messages with a snapshot, plus an email notification
+- **Incident playback**: search saved clips by year, month, day, event type, location, and camera, then play them back
+- **Member website**: system introduction, registration, and login pages
 
-## 系統畫面
+## Screenshots
 
-| 系統首頁 | 異常現象辨識 |
+| Website home page | Abnormal behavior detection |
 |:---:|:---:|
-| <img src="Image/網頁主畫面.png" width="420"> | <img src="Image/異常現象辨識功能頁面圖.png" width="420"> |
-| **LINE 即時通報** | **異常影像回放** |
-| <img src="Image/即時通報功能頁面圖.png" width="300"> | <img src="Image/影片回放功能頁面圖.png" width="420"> |
+| <img src="Image/網頁主畫面.png" width="420" alt="Website home page"> | <img src="Image/異常現象辨識功能頁面圖.png" width="420" alt="Detection screen"> |
+| **LINE real-time alerts** | **Incident playback** |
+| <img src="Image/即時通報功能頁面圖.png" width="300" alt="LINE alerts"> | <img src="Image/影片回放功能頁面圖.png" width="420" alt="Playback screen"> |
 
-## 系統架構
+## System Architecture
 
-<div align="center">
-<img src="Image/功能架構圖.jpg" width="700" alt="功能架構圖">
-</div>
+The system has three main parts:
+
+| Video stream processing | Abnormal behavior recognition (ML) | Real-time alert system |
+|---|---|---|
+| Video segmentation | Abnormal behavior model | Incident tracking data |
+| Frame feature extraction | Abnormal object (weapon) model | Alert reminders |
+| Object detection | Combined anomaly model | Alert notifications |
+| Object tracking | | |
 
 <details>
-<summary><b>系統流程說明圖</b></summary>
+<summary><b>Architecture diagram</b></summary>
 <br>
-<div align="center"><img src="Image/系統流程說明圖.png" width="520"></div>
+<div align="center"><img src="Image/功能架構圖.jpg" width="700" alt="Architecture diagram"></div>
 </details>
 
 <details>
-<summary><b>辨識與即時視訊處理程序圖</b></summary>
+<summary><b>System flow</b></summary>
 <br>
-<div align="center"><img src="Image/進行程序圖.png" width="520"></div>
+<div align="center"><img src="Image/系統流程說明圖.png" width="520" alt="System flow"></div>
 </details>
 
-更多 UML 圖（使用案例圖、循序圖、活動圖、通訊圖、元件圖、部署圖）都在 [`Image/`](Image/) 資料夾，完整說明見 [`Report/`](Report/) 中的《系統手冊》與《使用手冊》。
+<details>
+<summary><b>Detection and real-time video processing</b></summary>
+<br>
+<div align="center"><img src="Image/進行程序圖.png" width="520" alt="Processing flow"></div>
+</details>
 
-## 專案結構
+More UML diagrams (use case, sequence, activity, communication, component, and deployment diagrams) are in the [`Image/`](Image/) folder. The full system and user manuals are in [`Report/`](Report/).
+
+## Project Structure
 
 ```
 ├── Code
 │   ├── System
-│   │   ├── track(human_and_weapon_detection)        # YOLOv5 + DeepSORT 人物／武器偵測追蹤
-│   │   ├── violence_detection(abnormal_behavior_detection)  # 暴力行為辨識（Keras）
-│   │   ├── line_notify                              # LINE Notify 推播
-│   │   ├── send_gmail                               # Gmail 寄信通報
-│   │   └── get_video_pic                            # 擷取影片畫面
+│   │   ├── track(human_and_weapon_detection)                # Person / weapon detection and tracking (YOLOv5 + DeepSORT)
+│   │   ├── violence_detection(abnormal_behavior_detection)  # Violent behavior recognition (Keras)
+│   │   ├── line_notify                                      # LINE Notify alerts
+│   │   ├── send_gmail                                       # Email alerts via Gmail
+│   │   └── get_video_pic                                    # Frame capture from video
 │   └── Web
-│       ├── HP                                       # 系統網站（PHP / HTML / CSS / JS）
-│       └── DB                                       # MySQL 資料表結構
-├── Data                                             # 資料庫匯出檔
-├── Image                                            # 系統截圖與 UML 圖
-└── Report                                           # 系統手冊、使用手冊
+│       ├── HP                                               # Website (PHP / HTML / CSS / JS)
+│       └── DB                                               # MySQL schema
+├── Data                                                     # Database export
+├── Image                                                    # Screenshots and UML diagrams
+└── Report                                                   # System manual and user manual
 ```
 
-## 使用前須知
+## Before You Run It
 
-**模型檔**：人物追蹤用的 `crowdhuman_yolov5m.pt`（162MB）超過 GitHub 單檔上限，沒有放在 repo 裡。請從 [這裡下載](https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view?usp=sharing)（來源：[Yolov5_DeepSort_Pytorch](https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch)），放到：
+**Model file**: the person-tracking model `crowdhuman_yolov5m.pt` (162 MB) exceeds GitHub's file size limit, so it is not included. Download it [here](https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view?usp=sharing) (from [Yolov5_DeepSort_Pytorch](https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch)) and place it at:
 
 ```
 Code/System/track(human_and_weapon_detection)/yolov5/crowdhuman_yolov5m.pt
 ```
 
-**金鑰與帳號**：為了安全，以下內容沒有上傳，使用前請自行準備：
+**Credentials**: for security, the following are not included. Provide your own:
 
-- `send_gmail/`、`Web/HP/` 的 `credentials.json` 和 `token.json`：到 Google Cloud Console 建立 Gmail API 憑證
-- LINE Notify token：執行時用 `--token` 參數帶入，或改掉 `Line_notify_message.py` 裡的 `YOUR_LINE_NOTIFY_TOKEN`
-- `video.sql` 只保留資料表結構，會員資料已移除
+- `credentials.json` and `token.json` for `send_gmail/` and `Web/HP/`: create Gmail API credentials in the Google Cloud Console
+- LINE Notify token: pass it with the `--token` argument, or replace `YOUR_LINE_NOTIFY_TOKEN` in `Line_notify_message.py`
+- `video.sql` contains the table structure only; member data has been removed
 
-## 致謝
+## Acknowledgements
 
-人物追蹤部分以 [mikel-brostrom/Yolov5_DeepSort_Pytorch](https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch) 為基礎（包含 [YOLOv5](https://github.com/ultralytics/yolov5) 與 [deep_sort_pytorch](https://github.com/ZQPei/deep_sort_pytorch)）。
+Person tracking is based on [mikel-brostrom/Yolov5_DeepSort_Pytorch](https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch), which builds on [YOLOv5](https://github.com/ultralytics/yolov5) and [deep_sort_pytorch](https://github.com/ZQPei/deep_sort_pytorch).
